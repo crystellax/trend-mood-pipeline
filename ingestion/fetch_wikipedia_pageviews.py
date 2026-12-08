@@ -13,7 +13,7 @@ import requests
 
 BASE_URL = "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article"
 # Wikimedia asks every client to identify itself. Put your own contact here.
-HEADERS = {"User-Agent": "trend-mood-pipeline/0.1 (you@example.com)"}
+HEADERS = {"User-Agent": "trend-mood-pipeline/0.1 (crystel.laxamana@gmail.com)"}
 ARTICLES = ["Pilates", "Indoor_cycling", "Charity_shop", "Minimalism", "Maximalism"]
 RAW_DIR = Path("data/raw/wikipedia_pageviews")
 
