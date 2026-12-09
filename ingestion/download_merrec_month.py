@@ -5,8 +5,8 @@ from pathlib import Path
 from huggingface_hub import HfApi, hf_hub_download
 
 REPO_ID = "mercari-us/merrec"
-MONTH_FOLDER = "PASTE_A_FOLDER_NAME_HERE"  # from explore_merrec_files.py
-N_SHARDS = 10  # start small: roughly 1 GB; raise later
+MONTH_FOLDER = "20230501"  # from explore_merrec_files.py May data
+N_SHARDS = 10  # start small: roughly 1 GB; raise later. How many of a month's files to fetch. A shard is one piece of a dataset that has been split into many files
 LOCAL_DIR = Path("data/raw/merrec")
 
 
