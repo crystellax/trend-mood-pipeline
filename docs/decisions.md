@@ -8,4 +8,5 @@
   - Arts & Crafts, Garden: rise when news tone is negative (comfort hobbies).
   - Handmade fashion: exploratory. Compare its share of fashion demand when news tone is negative vs positive.
 - 2026-12-09: Narrowed handmade domain to fashion subcategories (Clothing, Accessories, Bags and purses, Jewelry). Dropped Ceramics and pottery, Candles, Housewares as off-thesis.
-  
+- 2026-12-09: Local data folders: data/raw holds untouched downloads; data/staged holds filtered files produced by ingestion scripts (v1 domains only). These feed BigQuery; dbt staging models will do the per-source cleanup there.
+- 2026-12-09: The raw dataset was created before billing was linked, so it kept the sandbox's 60-day table and partition expirations, which would have deleted the May 2023 partitions on load. Added clear_sandbox_expirations() to load_to_bigquery.py so the script enforces the dataset settings on every run instead of assuming them.
