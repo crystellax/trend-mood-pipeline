@@ -14,3 +14,7 @@
 - **Found:** 2,037 event keys appeared 2+ times (4,307 rows). All were exact copies across every column: likes, add-to-cart taps, checkout starts and offers. No views or completed purchases.
 - **Decision:** keep one row per key in `stg_merrec__events` with `dbt_utils.deduplicate`. Removes 2,270 rows (0.08%).
 - **Why:** likely logging retries; exact copies carry no extra information. Purchase counts were unaffected.
+## 2026-12-12: Price tiers in dim_items
+- **Decision:** budget (<$15), mid ($15-49), premium ($50-149), luxury ($150+).
+- **Why:** round numbers that roughly split resale prices; tests the lipstick effect (do cheap treats hold up when mood drops?).
+- **Revisit:** after checking how many items fall in each tier.
