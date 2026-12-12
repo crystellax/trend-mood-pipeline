@@ -1,0 +1,25 @@
+version: 2
+
+models:
+  - name: stg_merrec__events
+    description: One row per user event on Mercari (May 2023 slice), with clear names and types. No rows removed.
+    columns:
+      - name: event_key
+        description: Surrogate key from event time, user, session, event type and item.
+        data_tests:
+          - unique
+          - not_null
+      - name: event_date
+        description: Calendar date of the event (UTC).
+        data_tests:
+          - not_null
+      - name: event_type
+        description: What the user did, from viewing an item to completing a purchase.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['item_view', 'item_like', 'item_add_to_cart_tap', 'offer_make', 'buy_start', 'buy_comp']
+      - name: item_id
+        description: Listing ID. One item can appear in many events.
+        data_tests:
+          - not_null
