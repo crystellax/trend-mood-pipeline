@@ -37,3 +37,11 @@ Source: Mercari MerRec on Hugging Face (CC BY-NC 4.0). Slice: first 10 of 312 fi
 ## Limitations
 - 10 files is about 3% of May. Purchases (5,976 total) are too few for weekly trends in small domains; use views and likes as the main signal until more files are downloaded.
 - Seller-entered data: brands and categories can be wrong or missing.
+
+## Funnel rates by domain (BQ)
+
+- Domain	Like rate (likes ÷ views)	View → purchase	Checkouts completed
+- Beauty	19.9%	0.24%	47%
+- Travel	13.5%	0.17%	54%
+- Fashion	13.4%	0.08%	44%
+- Handmade	13.8%	0.08%	40% (12 of 30)
