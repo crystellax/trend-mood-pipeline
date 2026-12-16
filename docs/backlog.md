@@ -16,3 +16,9 @@ Ideas deliberately left out of v1 to keep scope focused. Revisit once the pipeli
 ## Data
 - **More MerRec files:** scale beyond 10 files once the pipeline works, so purchases (not just views and likes) can support weekly trends in small domains.
 - **Other months:** compare May with June to October (folders 20230601 to 20231001).
+
+## News tone (GDELT, from M5)
+- **Economy-only tone:** use GKG `V2Themes` (e.g. `ECON_*`) to keep only economy articles. Closer to "how people feel about the economy", but GKG is ~22 TB and tone is a text string to split, so it needs its own cost plan.
+- **US / English-only outlets:** filter `MentionSourceName` (and translation info) so the signal is closer to US mood, the market MerRec covers. Changes the signal's definition, so pick the rule before looking at results.
+- **Confidence threshold:** keep only mentions with a high `Confidence` (10-100). Tests whether clearer mentions change weekly tone.
+- **Rolling-median coverage rule:** compare each day to a rolling weekday median instead of the full-window median, so the March 2023 coverage break (+53% articles) doesn't make pre-break days look thin.
