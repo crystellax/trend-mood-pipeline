@@ -28,3 +28,22 @@ sources:
           - name: date
             data_tests:
               - not_null
+
+  - name: gdelt
+    description: >
+      GDELT 2.0 public dataset on BigQuery (real data, read-only, owned by the GDELT Project).
+      Tables are partitioned by day on ingestion time, so always filter on _PARTITIONDATE.
+      No data tests on these on purpose: a not_null test would scan the whole column (tens of GB).
+    database: gdelt-bq
+    schema: gdeltv2
+    tables:
+      - name: eventmentions
+        identifier: eventmentions_partitioned
+        description: >
+          One row per article mention of an event. Main news-tone signal:
+          MentionDocTone, dated by MentionTimeDate (UTC, YYYYMMDDHHMMSS integer).
+      - name: events
+        identifier: events_partitioned
+        description: >
+          One row per event. AvgTone is used only as a labeled robustness check,
+          not the main signal.

@@ -1,0 +1,60 @@
+version: 2
+
+models:
+  - name: stg_gdelt__articles
+    description: >
+      One row per news article seen by GDELT (real data, global, machine-translated to English).
+      Deduplicated from eventmentions, where an article repeats once per event it mentions.
+      Window = articles first seen 2022-12-26 to 2023-12-31 (UTC), i.e. 53 full ISO weeks.
+    columns:
+      - name: article_key
+        description: farm_fingerprint hash of the article URL (MentionIdentifier).
+        data_tests:
+          - unique
+          - not_null
+      - name: mention_date
+        description: Day GDELT first saw the article (UTC). Joins to dim_dates.date_day for 2023 dates.
+        data_tests:
+          - not_null
+      - name: article_tone
+        description: GDELT document tone = % positive words minus % negative words. Usually -10 to +10.
+        data_tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: -100
+                max_value: 100
+      - name: tone_spread
+        description: Max minus min tone across an article's rows. Should be 0.
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                max_value: 0
+              config:
+                warn_if: ">20000"
+                error_if: ">100000"
+      - name: n_mentions
+        description: How many event mentions this article had in GDELT.
+  
+  - name: stg_gdelt__events
+    description: >
+      One row per GDELT event logged 2022-12-26 to 2023-12-31 (UTC). ROBUSTNESS CHECK ONLY:
+      AvgTone is the first-impression tone of an event, weighted per event, not per article.
+    columns:
+      - name: event_id
+        description: GDELT GLOBALEVENTID.
+        data_tests:
+          - unique
+          - not_null
+      - name: added_date
+        description: Day GDELT logged the event (UTC). Not the day it happened.
+        data_tests:
+          - not_null
+      - name: event_tone
+        description: GDELT AvgTone, -100 to +100, usually -10 to +10.
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: -100
+                max_value: 100

@@ -35,3 +35,9 @@ models:
       +materialized: view
     marts:
       +materialized: table
+
+vars:
+  news_week_start: '2022-12-26'   # Monday of the ISO week containing 2023-01-01
+  news_week_end: '2023-12-31'     # Sunday, last day of the last 2023 ISO week
+  partition_buffer_days: 7        # partitions are by ingestion date, so read a week extra on each side
+  low_coverage_share: 0.4         # a day is "thin" below 40% of its weekday's median article count

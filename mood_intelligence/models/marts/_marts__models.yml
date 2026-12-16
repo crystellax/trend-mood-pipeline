@@ -57,3 +57,41 @@ models:
         data_tests:
           - unique
           - not_null
+  - name: fct_news_tone_weekly
+    description: >
+      One row per ISO week (Monday start), 53 weeks from 2022-12-26 to 2023-12-25. Real data (GDELT).
+      GLOBAL news tone, not US consumer mood. Joins to dim_dates on week_start.
+    columns:
+      - name: week_start
+        description: Monday of the ISO week. Joins to dim_dates.week_start.
+        data_tests:
+          - unique
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_dates')
+                field: week_start
+          - dbt_utils.sequential_values:
+              arguments:
+                interval: 7
+                datepart: day
+      - name: avg_article_tone
+        description: MAIN SIGNAL. Average GDELT tone per article (one vote per article), by the day GDELT first saw it (UTC).
+        data_tests:
+          - not_null
+      - name: n_articles
+        description: Articles behind the weekly average.
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 1
+      - name: min_day_share
+        description: Thinnest day of the week, as a share of that weekday's median article count. 0 = a day with no news.
+      - name: is_low_coverage
+        description: True if any day is below 40% of its weekday median (var low_coverage_share). Expected only for the week of 2023-03-20 (GDELT outage).
+        data_tests:
+          - not_null
+      - name: avg_event_tone
+        description: ROBUSTNESS CHECK ONLY. Average GDELT AvgTone per event (first-impression tone, weighted per event).
+        data_tests:
+          - not_null
