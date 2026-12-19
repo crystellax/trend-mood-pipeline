@@ -18,3 +18,23 @@
 - **Decision:** budget (<$15), mid ($15-49), premium ($50-149), luxury ($150+).
 - **Why:** round numbers that roughly split resale prices; tests the lipstick effect (do cheap treats hold up when mood drops?).
 - **Revisit:** after checking how many items fall in each tier.
+## 2026-12-18: Gold set sampling (M6)
+- **Decision:** disproportionate stratified sample with design weights. 5 strata, checked in order: handmade, vintage & collectibles, luxury tier, men, women. Draw 40 / 50 / 60 / 50 / 60 = 260, plus the 40-title pilot (dev only) = 300 labeled. Weight = stratum size / titles drawn.
+- **Why:** a random 260 would give about 2 handmade and 7 vintage & collectibles titles, too few to score rare styles. A floor of 40 per stratum gives about +/-15 points. Neyman allocation was ruled out: it needs per-stratum variance I don't have, and for yes/no outcomes it collapses toward proportional.
+- **Kept the full frame** (keychains, lanyards and pins included): the LLM will meet them in real data. Rule: non-wearables = none.
+- **Reproducible:** order by `farm_fingerprint(cast(item_id as string))`. Query: `mood_intelligence/analyses/gold_set_sample_v1.sql`.
+## 2026-12-18: Style labels v0.1 (M6)
+- **Decision:** 7 labels: vintage, designer, athleisure, maximal, minimal, preloved, none. Checked in that order (first match wins). Full rules: `evals/style_guide.md`.
+- **Changes from the plan's 6 labels:** added **preloved** (plain, unbranded, no-detail basics at budget/mid price), a trade-down signal. **Minimal** = plain pieces with a brand in the title or descriptive detail. **Maximal** includes bold/provocative styling (word list). **Fandom** folds into vintage only for franchises 20+ years old; current fandom = none. **Streetwear** moved to V2.
+- **Inputs:** title + category + brand + price (+ color). The LLM gets the same inputs in M7 so grading is fair.
+- **Why:** the 40-title pilot showed my gut labels used vintage for generic basics and leaned on price and brand, and had no home for fandom, streetwear or provocative styling.
+## 2026-12-18: Style labels v0.2 (M6)
+- **Designer tiers:** tier A luxury houses = designer at any price; tier B accessible luxury (Coach, Michael Kors, Tory Burch...) = designer only at $150+; fine jewelry = precious metal/stone named + $150+.
+- **Minimal vs preloved:** only a brand named in the title counts for minimal; a brand only in brand_name doesn't (Amisu tank top, Express flare jeans = preloved). Colors and materials count as detail. Preloved has no price cap.
+- **Also:** uniforms/workwear = none (with non-wearables and costumes); old brands without an era cue aren't vintage; maximal word list stays closed (added trash/trashy, whore/whores).
+- **Why:** relabeling the 40 pilot titles with v0.1 showed where the rules were unclear (accessible luxury, cheap 'gold' jewelry, small brands, uniforms).
+## 2026-12-18: Style labels v0.3 (M6)
+- **Themed items → preloved:** religious, cultural/ethnic, slogans, current fandom, sports teams without an era cue, and brand icons (Playboy Bunny). A theme beats color/material detail and isn't maximal.
+- **Minimal needs a well-known brand in the title;** small or unknown brands fall back to the category and the order, else preloved.
+- **Kept:** franchises 20+ years old (characters, shows, films) → vintage.
+- **Pilot:** 40 pilot titles finalized under v0.3 (7 labels changed from v0.1).
