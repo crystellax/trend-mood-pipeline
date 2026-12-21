@@ -38,3 +38,18 @@
 - **Minimal needs a well-known brand in the title;** small or unknown brands fall back to the category and the order, else preloved.
 - **Kept:** franchises 20+ years old (characters, shows, films) → vintage.
 - **Pilot:** 40 pilot titles finalized under v0.3 (7 labels changed from v0.1).
+## 2026-12-18: Mini-pilot before freezing the guide (M6)
+- **Decision:** before freezing v1.0, label 20 fresh main titles with v0.3, then fix any rule gaps. Taken from the 260 main titles: 3 handmade, 4 vintage & collectibles, 5 luxury, 4 men, 4 women (the first in each stratum's hash order). Marked `sample_part = mini_pilot` in `evals/gold_set_v1.csv`; their design weights are unchanged.
+- **Why:** the rules were written from the same 40 pilot titles they were checked on (in-sample). Testing them on unseen titles finds gaps before the full labeling run, so all main titles get labeled under one frozen guide and the kappa check isn't hurt by mid-run rule changes.
+- **Cost:** these 20 go to the dev set (the plan already puts ~100 titles in dev), so the test set stays untouched by rule-writing.
+
+## 2026-12-21: Style guide v0.4 after the mini-pilot (M6)
+- **Result:** 20 fresh titles labeled with v0.3; 14 of 20 matched the guide on first pass. 3 of the 6 misses were the "well-known brand" judgment (J.Crew, Keen, Vans).
+- **Decisions:**
+  - a tier A luxury brand on a non-wearable → `designer` (e.g. Patek Philippe novelty notebook). Tier B brands and franchises don't get the exception.
+  - only the title can give an era cue; the "Vintage & collectibles" category alone doesn't make an item `vintage`.
+  - duty / tactical uniform gear ("TDU") → uniforms → `none`.
+  - kept the well-known brand rule for `minimal` and added examples; a brand list stays the fallback if kappa shows disagreement.
+- **Why:** fix the gaps on unseen titles before freezing v1.0, so the 240 main titles are labeled under one rulebook.
+- All 60 labeled rows (pilot + mini-pilot) now carry `guide_version = v0.4`; the pilot labels didn't change.
+

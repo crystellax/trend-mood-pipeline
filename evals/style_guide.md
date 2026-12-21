@@ -1,6 +1,6 @@
 # Style guide: listing style labels
 
-**Version:** v0.3 (draft, Dec 18, 2026). Freeze as v1.0 before labeling the 260 main titles.
+**Version:** v0.4 (draft, Dec 21, 2026). Freeze as v1.0 before labeling the 240 main titles.
 **Used for:** the hand-labeled gold set (`evals/gold_set_v1.csv`, M6) and the LLM style labeler (M7).
 **Data:** MerRec listings (Mercari US, 2023), fashion + handmade domains. Real data.
 
@@ -23,7 +23,7 @@ Go down the list and stop at the **first** label that fits. This order is also t
 
 | order | label | one-line test |
 | --- | --- | --- |
-| 1 | `none` (not a style item) | is it something you don't wear, a uniform, or a costume? |
+| 1 | `none` (not a style item) | is it something you don't wear, a uniform, or a costume? (tier A luxury brand on a non-wearable → `designer`) |
 | 2 | `vintage` | is there an era cue, or a 20+ year old franchise? |
 | 3 | `designer` | tier A brand (any price), tier B brand at $150+, or fine jewelry at $150+? |
 | 4 | `athleisure` | is it activewear or an athletic shoe? |
@@ -40,13 +40,16 @@ Examples of the order at work: "Vintage Gucci bag" → `vintage` (2 comes before
 ### `none` (order 1): not a style item
 Always `none`, checked first:
 - **non-wearables:** keychains, lanyards, badge reels, pins, patches, charms, wallets, ID holders, car accessories, home items, kits, figures, plush
-- **uniforms and workwear:** scrubs, chef coats, work uniforms, school uniforms
+  - **exception (v0.4):** a **tier A** luxury brand on a non-wearable skips to `designer` ("Patek Philippe novelty notebook" → `designer`). Tier B brands and franchises don't get this exception ("Hello Kitty car plate" → `none`).
+- **uniforms and workwear:** scrubs, chef coats, work uniforms, school uniforms, duty / tactical uniform gear ("TDU" = Tactical Duty Uniform)
 - **costumes and cosplay**
 
 Bags, jewelry, watches, hats and shoes **are** wearable, so check them against the labels.
 
 ### `vintage` (order 2): an earlier era, or nostalgia
 **Definition:** the listing points to a **past era** (20+ years before 2023, so 2003 or earlier), or to a **franchise that's 20+ years old** (nostalgia). Seller-stated: we can't check real age, so the seller's era words count.
+
+**Only the title counts** (v0.4): the category "Vintage & collectibles" alone is **not** an era cue. No era word in the title → keep checking.
 
 **Counts as an era cue:**
 - a decade or year from 2003 or earlier: "40s-60s", "1950s", "90s", "1993"
@@ -91,7 +94,7 @@ Bags, jewelry, watches, hats and shoes **are** wearable, so check them against t
 **Rules:**
 - **price alone never makes a designer item.** A $285 sneaker isn't designer; a $90 Off-White tee is.
 - watch for look-alike names: **Mario Valentino ≠ Valentino**.
-- items that only *mention* a luxury brand aren't designer: "Patek Philippe novelty notebook" → `none` (non-wearable).
+- a **tier A** brand on a non-wearable is still `designer` ("Patek Philippe novelty notebook" → `designer`, v0.4). Look-alikes and "-inspired" items aren't the brand ("Gucci-inspired" ≠ Gucci).
 - add new brands to tier A or B with the date (check them against The RealReal's designer directory).
 
 ### `athleisure` (order 4): activewear and athletic shoes
@@ -104,7 +107,7 @@ Bags, jewelry, watches, hats and shoes **are** wearable, so check them against t
 - `category_l2` = "Athletic apparel" leans athleisure, but the title still decides
 
 **Not athleisure:**
-- technical outdoor gear (hiking or fishing sandals, tactical belts) → keep checking
+- technical outdoor gear (hiking or fishing sandals, tactical belts) → keep checking (usually `minimal` when a well-known brand or detail is in the title; tactical **uniform** gear → `none`)
 - swimwear → keep checking
 - fashion sneakers (category "Fashion sneakers", e.g. platform Converse) → keep checking
 
@@ -140,7 +143,7 @@ Bags, jewelry, watches, hats and shoes **are** wearable, so check them against t
 
 ### `minimal` (order 7): plain pieces with a well-known brand in the title, or detail
 **Definition:** a **plain** piece (no maximal word, no theme) that has **either**:
-- a **well-known brand named in the title**: a widely sold national or global brand ("Zara high rise jeans", "Anthropologie sweater", "Levi's", "Jessica Simpson sandals"). A brand that's only in `brand_name` **doesn't count**. **Small or unknown brands** ("UpWest", "Andree by Unit", "Pura Vida") **don't count either**: use the category for context and keep checking; if nothing else fits → `preloved`.
+- a **well-known brand named in the title**: a widely sold national or global brand ("Zara high rise jeans", "Anthropologie sweater", "Levi's", "Jessica Simpson sandals"; from the mini-pilot: J.Crew, Keen, Vans, Eddie Bauer, Urban Outfitters). Outdoor and skate brands count too. A brand that's only in `brand_name` **doesn't count**. **Small or unknown brands** ("UpWest", "Andree by Unit", "Pura Vida") **don't count either**: use the category for context and keep checking; if nothing else fits → `preloved`.
 - **descriptive detail**: a color, a fabric or material (including jewelry metals and stones), or a specific design detail
 
 **Counts as descriptive detail:** ivory, black, navy, maroon, pink, cashmere, wool, linen, silk, 100% cotton, leather, gold, silver, S925, diamond, rose quartz, ribbed, mock neck, V-neck, cable knit, acid wash
@@ -170,14 +173,23 @@ Nothing above fits. With preloved having no price cap, this should be rare for c
 
 - **`flag` = `?`** whenever you hesitate. Flagged titles become new rules or examples.
 - **`notes`**: a few words on why, especially for flagged titles and ties. Name the rule you used ("order 3 beat 5").
-- **`guide_version`**: the version you labeled with (`pilot`, `v0.1`, `v0.2`, `v0.3`, `v1.0`).
+- **`guide_version`**: the version you labeled with (`pilot`, `v0.1`, `v0.2`, `v0.3`, `v0.4`, `v1.0`).
 
 ## 5. Open questions
 
 - [x] ~~Small or unknown brands in the title~~ → don't count; check the category, keep going down the order, else `preloved` (v0.3)
-- [ ] "Well-known brand" is a judgment call: watch it in the relabel + kappa check. If it causes disagreement, replace it with a brand list.
+- [ ] "Well-known brand" is a judgment call: watch it in the relabel + kappa check. If it causes disagreement, replace it with a brand list. (mini-pilot: 3 of 6 disagreements were this; kept the rule, added examples, v0.4)
+- [x] ~~Does the category "Vintage & collectibles" count as an era cue?~~ → no, only the title (v0.4)
+- [x] ~~Tier A brand on a non-wearable?~~ → `designer` (v0.4)
+- [x] ~~Tactical duty gear?~~ → uniform → `none` (v0.4)
 
 ## Changelog
+
+- **v0.4 · 2026-12-21:** after the mini-pilot (20 fresh titles labeled with v0.3; 14 of 20 matched the guide).
+  - **tier A brands beat "non-wearable"**: a tier A luxury brand on a non-wearable → `designer`.
+  - **only the title gives an era cue**: the "Vintage & collectibles" category alone doesn't make an item `vintage`.
+  - **duty / tactical uniform gear** ("TDU") → uniforms → `none`.
+  - kept the well-known brand rule for minimal; added J.Crew, Keen, Vans, Eddie Bauer, Urban Outfitters as examples (outdoor and skate brands count).
 
 - **v0.3 · 2026-12-18:** after reviewing the pilot with v0.2.
   - new order 6: **themed items → `preloved`** (religious, cultural/ethnic, slogan, current fandom, sports teams w/o era cue, brand icons like the Playboy Bunny). A theme beats color/material detail, and a theme isn't maximal.

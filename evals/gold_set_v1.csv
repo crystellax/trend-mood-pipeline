@@ -1,47 +1,64 @@
 ﻿sample_part,stratum,draw_order,design_weight,item_id,item_title,category_l1,category_l2,category_l3,brand_name,item_color,price_usd,price_tier,label,flag,notes,guide_version
-pilot,1_handmade,26,,101563540,10 White Pearl Wooden Cross Baptism Keychains souvenirs,Handmade,Accessories,Keychain,,,7,budget,none,,,v0.3
-pilot,3_luxury,29,,194406025,2012 retro jordan Bred 11,Men,Shoes,Athletic,Air Jordan,,285,luxury,athleisure,,v0.3: 'Retro' = Jordan model name + 2012 → not vintage; athletic shoe,v0.3
-pilot,4_men,3,,1184398,Vintage Sean John Shirt,Men,Tops,T-shirts,Sean John,,20,mid,vintage,,,v0.3
-pilot,4_men,9,,48636819,Off White Undercover Tee,Men,Tops,T-shirts,Off-White,,90,premium,designer,,v0.3: tier A brand (typo fix: was 'luxury'),v0.3
-pilot,4_men,12,,182736989,Jesus Loves You Company Maroon Check Front For Good News Hoodie,Men,Sweats & hoodies,Hoodie,,,18,mid,preloved,,,v0.3
-pilot,4_men,14,,25707456,Vintage Star Wars Darth Vader shirt,Men,Tops,T-shirts,Star Wars,,34,mid,vintage,,,v0.3
-pilot,4_men,37,,45696026,Air Jordan Retro 1 Low G Golf Black Croc Skin Men's Size 7 / Women's 8.5,Men,Shoes,Athletic,Air Jordan,,87.96,premium,athleisure,,,v0.3
-pilot,5_women,1,,28480856,UpWest Bikini Bottoms F9-48,Women,Swimwear,Two-piece,,,19,mid,preloved,,,v0.3
-pilot,5_women,2,,104021334,Bohemian Long Maxi Green Hawaii Summer Dress M,Women,Dresses,Maxi,Boutique,,34,mid,maximal,,,v0.3
-pilot,5_women,4,,207153247,NWT Grey's Anatomy Spandex Stretch Jogger Scrub Pants in Indigo size Large Tall,Women,Pants,Other,Grey's Anatomy,,23.75,mid,none,,should uniforms move to none? | v0.3: uniforms/workwear → none (order 1),v0.3
-pilot,5_women,5,,189113753,One Teaspoon TRASH WHORES Shorts Size 26,Women,Shorts,Denim,One Teaspoon,,41,mid,maximal,,,v0.3
-pilot,5_women,6,,159665239,Lululemon Ready to Rulu Straight Leg HR Pant,Women,Athletic apparel,Athletic Pants,lululemon athletica,,114,premium,athleisure,,,v0.3
-pilot,5_women,7,,3726098,"Ellie 5"" 500-Sunny Chunky Platform Shoes",Women,Shoes,Heels,,,24,mid,maximal,,,v0.3
-pilot,5_women,8,,129896180,Anthropologie Welford Mock Neck Pullover Sweater Top Ivory Size S,Women,Sweaters,Crewneck,Anthropologie,,45,mid,minimal,,,v0.3
-pilot,5_women,10,,39255076,Diamond Gold Band S925 Sz 7.5,Women,Jewelry,Rings,Handmade,,23.75,mid,minimal,,v0.3: gold/diamond/S925 = material detail; under $150 → not fine jewelry,v0.3
-pilot,5_women,11,,40745373,sweatpants Fila,Women,Athletic apparel,Athletic Sweat Pants,Fila,,15,mid,athleisure,,,v0.3
-pilot,5_women,13,,178701176,Women superlite adidas socks,Women,Athletic apparel,Socks,Adidas,,9,budget,athleisure,,,v0.3
-pilot,5_women,15,,111524791,Lace Up Tunic,Women,Tops & blouses,Tunic,Anthropologie,,10,budget,preloved,,,v0.3
-pilot,5_women,16,,60425325,Andree by Unit Blouse,Women,Tops & blouses,Blouse,Andree,,33,mid,preloved,,,v0.3
-pilot,5_women,17,,200601225,Indian pink bangles,Women,Jewelry,,,,11,budget,preloved,,,v0.3
-pilot,5_women,18,,137055766,Adrianna Pappell Beaded Cocktail Dress,Women,Dresses,"Above knee, mini",Adrianna Papell,,60,premium,maximal,,,v0.3
-pilot,5_women,19,,6236158,To the end zip up Hoodie,Women,Sweaters,Hooded,,,50,premium,preloved,,,v0.3
-pilot,5_women,20,,13360294,Lululemon swiftly tech long sleeve bundle of 2,Women,Athletic apparel,Athletic T-Shirts,lululemon athletica,,118,premium,athleisure,,,v0.3
-pilot,5_women,21,,209967047,Zara high rise slim fit jeans,Women,Jeans,Straight leg,ZARA,,25,mid,minimal,,,v0.3
-pilot,5_women,22,,214922455,Playboy Bunny Tote Purse,Women,Women's handbags,Tote Bags,Playboy,,28,mid,preloved,,v0.3: brand icon (Playboy Bunny) = themed → preloved,v0.3
-pilot,5_women,23,,165057810,Sports bra,Women,Athletic apparel,Sports bras,Woolite,,10,budget,athleisure,,,v0.3
-pilot,5_women,24,,226487866,Faux Leather Crop Top Corset Size L,Women,Tops & blouses,,,,17,mid,maximal,,,v0.3
-pilot,5_women,25,,63228958,Disney Loungefly Halloween mouse ears,Women,Women's accessories,Hair accessories,Loungefly,,39,mid,vintage,,,v0.3
-pilot,5_women,27,,8792859,Aybl leggings,Women,Athletic apparel,Athletic Leggings,,,33.25,mid,athleisure,,,v0.3
-pilot,5_women,28,,104777593,Sandals Jessica Simpson-NEW,Women,Shoes,Sandals,Jessica Simpson,,23,mid,minimal,,,v0.3
-pilot,5_women,30,,150577115,Converse Chuck Taylor All Star Platform High Papyrus size 7.5W NEW,Women,Shoes,Fashion sneakers,Converse,,100,premium,maximal,,,v0.3
-pilot,5_women,31,,147136624,Lululemon sleavless shirt size 8,Women,Athletic apparel,Athletic T-Shirts,lululemon athletica,,15,mid,athleisure,,,v0.3
-pilot,5_women,32,,76402575,Fossil X-Large Tan Brown Leather Satchel Tote Shoulder Handbag EUC! $325.,Women,Women's handbags,Shoulder Bags,,,90,premium,minimal,,v0.3: tan brown leather = color + material; Fossil isn't tier B,v0.3
-pilot,5_women,33,,7820899,Jamie Sadock Skort,Women,Athletic apparel,Athletic Skorts,Jamie Sadock,,8,budget,athleisure,,,v0.3
-pilot,5_women,34,,246774960,Rose Quartz + Kyanite Necklace + Ring Set,Women,Jewelry,Necklaces,Handmade,,46,mid,minimal,,v0.3: rose quartz + kyanite = material detail,v0.3
-pilot,5_women,35,,6545040,Tank Top,Women,Tops & blouses,Tank Tops,Amisu,,7.71,budget,preloved,,,v0.3
-pilot,5_women,36,,84655041,Flare jeans,Women,Jeans,Flare,Express,,9,budget,preloved,,,v0.3
-pilot,5_women,38,,153557209,JOE'S JEANS Women's Blue Hello Vixen Ankle Sassy Skinny Ankle Denim 30.,Women,Jeans,Skinny Jeans,Joe's Jeans,,5,budget,maximal,,,v0.3
-pilot,5_women,39,,172650610,PURA VIDA Coordinating Bracelet Set NEW,Women,Jewelry,Bracelets,Pura Vida,,18,mid,preloved,,not sure what this should be,v0.3
-pilot,5_women,40,,10793000,Sketchers Cooled Memory Foam Shoes Size 7,Women,Shoes,Athletic,SKECHERS,,19,mid,athleisure,,,v0.3
-main,1_handmade,1,258.75,223968722,Packed Party Essentials Confetti ID Holder and Lanyard,Handmade,Accessories,Lanyard,,,5,budget,,,,
-main,1_handmade,2,258.75,23969712,Parakeet Griffon furry adopt fursuit badge,Handmade,Accessories,Lanyard,,,27.44,mid,,,,
-main,1_handmade,3,258.75,221376157,Hueplate.com Hello Kitty Car Plate,Handmade,Accessories,,Hello Kitty,,36,mid,,,,
+pilot,1_handmade,26,,101563540,10 White Pearl Wooden Cross Baptism Keychains souvenirs,Handmade,Accessories,Keychain,,,7,budget,none,,,v0.4
+pilot,3_luxury,29,,194406025,2012 retro jordan Bred 11,Men,Shoes,Athletic,Air Jordan,,285,luxury,athleisure,,v0.3: 'Retro' = Jordan model name + 2012 → not vintage; athletic shoe,v0.4
+pilot,4_men,3,,1184398,Vintage Sean John Shirt,Men,Tops,T-shirts,Sean John,,20,mid,vintage,,,v0.4
+pilot,4_men,9,,48636819,Off White Undercover Tee,Men,Tops,T-shirts,Off-White,,90,premium,designer,,v0.3: tier A brand (typo fix: was 'luxury'),v0.4
+pilot,4_men,12,,182736989,Jesus Loves You Company Maroon Check Front For Good News Hoodie,Men,Sweats & hoodies,Hoodie,,,18,mid,preloved,,,v0.4
+pilot,4_men,14,,25707456,Vintage Star Wars Darth Vader shirt,Men,Tops,T-shirts,Star Wars,,34,mid,vintage,,,v0.4
+pilot,4_men,37,,45696026,Air Jordan Retro 1 Low G Golf Black Croc Skin Men's Size 7 / Women's 8.5,Men,Shoes,Athletic,Air Jordan,,87.96,premium,athleisure,,,v0.4
+pilot,5_women,1,,28480856,UpWest Bikini Bottoms F9-48,Women,Swimwear,Two-piece,,,19,mid,preloved,,,v0.4
+pilot,5_women,2,,104021334,Bohemian Long Maxi Green Hawaii Summer Dress M,Women,Dresses,Maxi,Boutique,,34,mid,maximal,,,v0.4
+pilot,5_women,4,,207153247,NWT Grey's Anatomy Spandex Stretch Jogger Scrub Pants in Indigo size Large Tall,Women,Pants,Other,Grey's Anatomy,,23.75,mid,none,,should uniforms move to none? | v0.3: uniforms/workwear → none (order 1),v0.4
+pilot,5_women,5,,189113753,One Teaspoon TRASH WHORES Shorts Size 26,Women,Shorts,Denim,One Teaspoon,,41,mid,maximal,,,v0.4
+pilot,5_women,6,,159665239,Lululemon Ready to Rulu Straight Leg HR Pant,Women,Athletic apparel,Athletic Pants,lululemon athletica,,114,premium,athleisure,,,v0.4
+pilot,5_women,7,,3726098,"Ellie 5"" 500-Sunny Chunky Platform Shoes",Women,Shoes,Heels,,,24,mid,maximal,,,v0.4
+pilot,5_women,8,,129896180,Anthropologie Welford Mock Neck Pullover Sweater Top Ivory Size S,Women,Sweaters,Crewneck,Anthropologie,,45,mid,minimal,,,v0.4
+pilot,5_women,10,,39255076,Diamond Gold Band S925 Sz 7.5,Women,Jewelry,Rings,Handmade,,23.75,mid,minimal,,v0.3: gold/diamond/S925 = material detail; under $150 → not fine jewelry,v0.4
+pilot,5_women,11,,40745373,sweatpants Fila,Women,Athletic apparel,Athletic Sweat Pants,Fila,,15,mid,athleisure,,,v0.4
+pilot,5_women,13,,178701176,Women superlite adidas socks,Women,Athletic apparel,Socks,Adidas,,9,budget,athleisure,,,v0.4
+pilot,5_women,15,,111524791,Lace Up Tunic,Women,Tops & blouses,Tunic,Anthropologie,,10,budget,preloved,,,v0.4
+pilot,5_women,16,,60425325,Andree by Unit Blouse,Women,Tops & blouses,Blouse,Andree,,33,mid,preloved,,,v0.4
+pilot,5_women,17,,200601225,Indian pink bangles,Women,Jewelry,,,,11,budget,preloved,,,v0.4
+pilot,5_women,18,,137055766,Adrianna Pappell Beaded Cocktail Dress,Women,Dresses,"Above knee, mini",Adrianna Papell,,60,premium,maximal,,,v0.4
+pilot,5_women,19,,6236158,To the end zip up Hoodie,Women,Sweaters,Hooded,,,50,premium,preloved,,,v0.4
+pilot,5_women,20,,13360294,Lululemon swiftly tech long sleeve bundle of 2,Women,Athletic apparel,Athletic T-Shirts,lululemon athletica,,118,premium,athleisure,,,v0.4
+pilot,5_women,21,,209967047,Zara high rise slim fit jeans,Women,Jeans,Straight leg,ZARA,,25,mid,minimal,,,v0.4
+pilot,5_women,22,,214922455,Playboy Bunny Tote Purse,Women,Women's handbags,Tote Bags,Playboy,,28,mid,preloved,,v0.3: brand icon (Playboy Bunny) = themed → preloved,v0.4
+pilot,5_women,23,,165057810,Sports bra,Women,Athletic apparel,Sports bras,Woolite,,10,budget,athleisure,,,v0.4
+pilot,5_women,24,,226487866,Faux Leather Crop Top Corset Size L,Women,Tops & blouses,,,,17,mid,maximal,,,v0.4
+pilot,5_women,25,,63228958,Disney Loungefly Halloween mouse ears,Women,Women's accessories,Hair accessories,Loungefly,,39,mid,vintage,,,v0.4
+pilot,5_women,27,,8792859,Aybl leggings,Women,Athletic apparel,Athletic Leggings,,,33.25,mid,athleisure,,,v0.4
+pilot,5_women,28,,104777593,Sandals Jessica Simpson-NEW,Women,Shoes,Sandals,Jessica Simpson,,23,mid,minimal,,,v0.4
+pilot,5_women,30,,150577115,Converse Chuck Taylor All Star Platform High Papyrus size 7.5W NEW,Women,Shoes,Fashion sneakers,Converse,,100,premium,maximal,,,v0.4
+pilot,5_women,31,,147136624,Lululemon sleavless shirt size 8,Women,Athletic apparel,Athletic T-Shirts,lululemon athletica,,15,mid,athleisure,,,v0.4
+pilot,5_women,32,,76402575,Fossil X-Large Tan Brown Leather Satchel Tote Shoulder Handbag EUC! $325.,Women,Women's handbags,Shoulder Bags,,,90,premium,minimal,,v0.3: tan brown leather = color + material; Fossil isn't tier B,v0.4
+pilot,5_women,33,,7820899,Jamie Sadock Skort,Women,Athletic apparel,Athletic Skorts,Jamie Sadock,,8,budget,athleisure,,,v0.4
+pilot,5_women,34,,246774960,Rose Quartz + Kyanite Necklace + Ring Set,Women,Jewelry,Necklaces,Handmade,,46,mid,minimal,,v0.3: rose quartz + kyanite = material detail,v0.4
+pilot,5_women,35,,6545040,Tank Top,Women,Tops & blouses,Tank Tops,Amisu,,7.71,budget,preloved,,,v0.4
+pilot,5_women,36,,84655041,Flare jeans,Women,Jeans,Flare,Express,,9,budget,preloved,,,v0.4
+pilot,5_women,38,,153557209,JOE'S JEANS Women's Blue Hello Vixen Ankle Sassy Skinny Ankle Denim 30.,Women,Jeans,Skinny Jeans,Joe's Jeans,,5,budget,maximal,,,v0.4
+pilot,5_women,39,,172650610,PURA VIDA Coordinating Bracelet Set NEW,Women,Jewelry,Bracelets,Pura Vida,,18,mid,preloved,,not sure what this should be,v0.4
+pilot,5_women,40,,10793000,Sketchers Cooled Memory Foam Shoes Size 7,Women,Shoes,Athletic,SKECHERS,,19,mid,athleisure,,,v0.4
+mini_pilot,1_handmade,1,258.75,223968722,Packed Party Essentials Confetti ID Holder and Lanyard,Handmade,Accessories,Lanyard,,,5,budget,none,,,v0.4
+mini_pilot,1_handmade,2,258.75,23969712,Parakeet Griffon furry adopt fursuit badge,Handmade,Accessories,Lanyard,,,27.44,mid,none,,badge = non-wearable (order 1),v0.4
+mini_pilot,1_handmade,3,258.75,221376157,Hueplate.com Hello Kitty Car Plate,Handmade,Accessories,,Hello Kitty,,36,mid,none,,,v0.4
+mini_pilot,2_vintage_collectibles,1,874.28,239027565,40s-60s Vintage Rayon Japanese Pajama Set S,Vintage & collectibles,Clothing,Other,,,50,premium,vintage,,,v0.4
+mini_pilot,2_vintage_collectibles,2,874.28,79249436,Sterling silver pearl earrings,Vintage & collectibles,Jewelry,Earrings,Sterling,,24,mid,minimal,,v0.4: category alone isn't an era cue → minimal (sterling silver + pearl),v0.4
+mini_pilot,2_vintage_collectibles,3,874.28,105133838,Vintage Disney Kids Fanny Pack,Vintage & collectibles,Accessories,Wallet,Disney,,12,budget,vintage,,,v0.4
+mini_pilot,2_vintage_collectibles,4,874.28,100537823,Vintage Southwestern Sterling Silver Sandcast Green Onyx ring size 6,Vintage & collectibles,Jewelry,Ring,Handmade,,75,premium,vintage,,,v0.4
+mini_pilot,3_luxury,1,"2,004.77",180780403,patek philippe novelty notebook,Men,Men's accessories,Watches,Patek Philippe,,285,luxury,designer,,v0.4: tier A brand beats non-wearable → designer,v0.4
+mini_pilot,3_luxury,2,"2,004.77",53106910,Bundle,Women,Dresses,Other,Alice + Olivia,,160,luxury,designer,,,v0.4
+mini_pilot,3_luxury,3,"2,004.77",158097339,Chanel high heel lady’s shoes,Women,Shoes,Sandals,Chanel,,880.65,luxury,designer,,,v0.4
+mini_pilot,3_luxury,4,"2,004.77",58922181,Burberry Ribbed Knit Sweater,Women,Sweaters,Crewneck,Burberry,,248.9,luxury,designer,,,v0.4
+mini_pilot,3_luxury,5,"2,004.77",197586279,J.Crew Mens $490 Franconia Parka Green Size L BJ472,Men,Coats & jackets,Parka,J.Crew,,212,luxury,minimal,,v0.4: well-known brand + color → minimal,v0.4
+mini_pilot,4_men,1,"5,460.20",110079714,Keen Mens Newport H2 Outdoor Hiking Fishing Sandals Brown Orange Size 10.5,Men,Shoes,Sandals,KEEN,,20,mid,minimal,,v0.4: well-known brand + colors → minimal,v0.4
+mini_pilot,4_men,2,"5,460.20",219030944,5.11 tactical belt double duty TDU M/L reversible,Men,Men's accessories,Belts,5.11 Tactical,,21,mid,none,,v0.4: TDU = tactical duty uniform gear → none,v0.4
+mini_pilot,4_men,3,"5,460.20",234948571,"Vans Slip On ""Packing Tape""",Men,Shoes,,VANS,,59,premium,minimal,,v0.4: well-known brand in title → minimal,v0.4
+mini_pilot,4_men,4,"5,460.20",108613753,Magnanni and Paul Fredrick - 10Men,Men,Shoes,Oxfords,Magnanni,,56,premium,preloved,,,v0.4
+mini_pilot,5_women,1,"18,288.95",191949992,10k Michael Anthony Two Toned Angel Necklace,Women,Jewelry,Necklaces,Stampd,,75,premium,preloved,,,v0.4
+mini_pilot,5_women,2,"18,288.95",13247545,Urban Outfitters White Eyelet Babydoll dress,Women,Dresses,"Above knee, mini",Urban Outfitters,,30,mid,minimal,,,v0.4
+mini_pilot,5_women,3,"18,288.95",80792697,Black Pants,Women,Pants,Dress pants,Princess Polly,,33.25,mid,minimal,,,v0.4
+mini_pilot,5_women,4,"18,288.95",41891505,Eddie Bauer women’s jacket,Women,Coats & jackets,Other,Eddie Bauer,,35,mid,minimal,,,v0.4
 main,1_handmade,4,258.75,215209778,Pink Mickey Mouse chenille patch,Handmade,Accessories,Patch,Stoney Clover Lane,,10,budget,,,,
 main,1_handmade,5,258.75,164555223,Promare 3D Double Sided Acrylic stand,Handmade,Accessories,Charm,Independent,,23.4,mid,,,,
 main,1_handmade,6,258.75,122454388,Rengoku cosplay and wig Miccostumes demon slayer,Handmade,Clothing,Costume,,,40,mid,,,,
@@ -79,10 +96,6 @@ main,1_handmade,37,258.75,135236135,Nautical Wristlet,Handmade,Bags and purses,W
 main,1_handmade,38,258.75,32849400,Mermaid jewelry dish,Handmade,Accessories,Other,Handmade,,17,mid,,,,
 main,1_handmade,39,258.75,38387596,Doki Doki SR Kanao Tsuyuri Cosplay,Handmade,Clothing,Costume,Funimation Production,,55,premium,,,,
 main,1_handmade,40,258.75,71066541,Glass Girl Choker Necklace & Earrings Brown Hand knotted Leather,Handmade,Jewelry,,Handmade,,38,mid,,,,
-main,2_vintage_collectibles,1,874.28,239027565,40s-60s Vintage Rayon Japanese Pajama Set S,Vintage & collectibles,Clothing,Other,,,50,premium,,,,
-main,2_vintage_collectibles,2,874.28,79249436,Sterling silver pearl earrings,Vintage & collectibles,Jewelry,Earrings,Sterling,,24,mid,,,,
-main,2_vintage_collectibles,3,874.28,105133838,Vintage Disney Kids Fanny Pack,Vintage & collectibles,Accessories,Wallet,Disney,,12,budget,,,,
-main,2_vintage_collectibles,4,874.28,100537823,Vintage Southwestern Sterling Silver Sandcast Green Onyx ring size 6,Vintage & collectibles,Jewelry,Ring,Handmade,,75,premium,,,,
 main,2_vintage_collectibles,5,874.28,41201916,14kt gold & sterling silver brooch,Vintage & collectibles,Jewelry,Brooch,Stampd,,57,premium,,,,
 main,2_vintage_collectibles,6,874.28,25355511,lesportsac Mini bucket crossbody  bag  purse nantucket rose new,Vintage & collectibles,Bags and purses,Clutch,LeSportsac,,31,mid,,,,
 main,2_vintage_collectibles,7,874.28,45350459,Like new Vintage Wool Cardigan Multicolor Sweater,Vintage & collectibles,Clothing,Sweater,Worthington,,7,budget,,,,
@@ -129,11 +142,6 @@ main,2_vintage_collectibles,47,874.28,85283364,Vintage pins,Vintage & collectibl
 main,2_vintage_collectibles,48,874.28,112690546,"Authentic Louis Vuitton Lock&Key, Bagcharms",Vintage & collectibles,Accessories,Keychain,Louis Vuitton,,120,premium,,,,
 main,2_vintage_collectibles,49,874.28,181834416,100 Anniversary Disneyland Starbucks Keychain,Vintage & collectibles,Accessories,Keychain,Starbucks,,26,mid,,,,
 main,2_vintage_collectibles,50,874.28,168691674,GUCCI CLUTCH ***SOLD***,Vintage & collectibles,Bags and purses,Handbag,Gucci,,385,luxury,,,,
-main,3_luxury,1,"2,004.77",180780403,patek philippe novelty notebook,Men,Men's accessories,Watches,Patek Philippe,,285,luxury,,,,
-main,3_luxury,2,"2,004.77",53106910,Bundle,Women,Dresses,Other,Alice + Olivia,,160,luxury,,,,
-main,3_luxury,3,"2,004.77",158097339,Chanel high heel lady’s shoes,Women,Shoes,Sandals,Chanel,,880.65,luxury,,,,
-main,3_luxury,4,"2,004.77",58922181,Burberry Ribbed Knit Sweater,Women,Sweaters,Crewneck,Burberry,,248.9,luxury,,,,
-main,3_luxury,5,"2,004.77",197586279,J.Crew Mens $490 Franconia Parka Green Size L BJ472,Men,Coats & jackets,Parka,J.Crew,,212,luxury,,,,
 main,3_luxury,6,"2,004.77",204157009,Rare Golden Goose sneakers,Women,Shoes,Fashion sneakers,Golden Goose,,360,luxury,,,,
 main,3_luxury,7,"2,004.77",95073607,GGDB/ SSTAR sneakers,Men,Shoes,Athletic,Golden Goose,,183,luxury,,,,
 main,3_luxury,8,"2,004.77",234554086,New balance 2002r,Men,Shoes,Athletic,Adidas,,160,luxury,,,,
@@ -189,10 +197,6 @@ main,3_luxury,57,"2,004.77",159652852,Brahmin Crossbody,Women,Women's handbags,C
 main,3_luxury,58,"2,004.77",199033018,Coach Margot Carryall Crossbody Pink Camo Rose,Women,Women's handbags,Satchel,Coach,pink/multicolor,195,luxury,,,,
 main,3_luxury,59,"2,004.77",88172278,Air Jordan 5s retro green,Men,Shoes,Athletic,Air Jordan,,151,luxury,,,,
 main,3_luxury,60,"2,004.77",185306137,MCM Cognac Stripe Two-way Shoulder /Crossbody Bag,Women,Women's handbags,Shoulder Bags,MCM,,405.65,luxury,,,,
-main,4_men,1,"5,460.20",110079714,Keen Mens Newport H2 Outdoor Hiking Fishing Sandals Brown Orange Size 10.5,Men,Shoes,Sandals,KEEN,,20,mid,,,,
-main,4_men,2,"5,460.20",219030944,5.11 tactical belt double duty TDU M/L reversible,Men,Men's accessories,Belts,5.11 Tactical,,21,mid,,,,
-main,4_men,3,"5,460.20",234948571,"Vans Slip On ""Packing Tape""",Men,Shoes,,VANS,,59,premium,,,,
-main,4_men,4,"5,460.20",108613753,Magnanni and Paul Fredrick - 10Men,Men,Shoes,Oxfords,Magnanni,,56,premium,,,,
 main,4_men,5,"5,460.20",191574789,gallery dept shirt,Men,Tops,T-shirts,,,75,premium,,,,
 main,4_men,6,"5,460.20",246684467,Vans,Men,Shoes,Slip-Ons,VANS,,20,mid,,,,
 main,4_men,7,"5,460.20",203972524,Kane Brown KB music shirt,Men,Tops,T-shirts,Gildan,,19,mid,,,,
@@ -239,10 +243,6 @@ main,4_men,47,"5,460.20",112538306,AllSaints men’s catch biker leather jacket,
 main,4_men,48,"5,460.20",147992908,Invicta Men's Watch 18026 Pro Diver 52MM Case Black Tone,Men,Men's accessories,Watches,Invicta,other,120,premium,,,,
 main,4_men,49,"5,460.20",14358275,Chicago White Sox Cooperstown Raglan,Men,Tops,T-shirts,Cooperstown Collection,,25,mid,,,,
 main,4_men,50,"5,460.20",129407330,Brand New Fossil Flynn Watch,Men,Men's accessories,Watches,Fossil,,69,premium,,,,
-main,5_women,1,"18,288.95",191949992,10k Michael Anthony Two Toned Angel Necklace,Women,Jewelry,Necklaces,Stampd,,75,premium,,,,
-main,5_women,2,"18,288.95",13247545,Urban Outfitters White Eyelet Babydoll dress,Women,Dresses,"Above knee, mini",Urban Outfitters,,30,mid,,,,
-main,5_women,3,"18,288.95",80792697,Black Pants,Women,Pants,Dress pants,Princess Polly,,33.25,mid,,,,
-main,5_women,4,"18,288.95",41891505,Eddie Bauer women’s jacket,Women,Coats & jackets,Other,Eddie Bauer,,35,mid,,,,
 main,5_women,5,"18,288.95",92730039,Ann Taylor LOFT Tank Sz XL Teal Green & Blue Design,Women,Tops & blouses,Tank Tops,Ann Taylor LOFT,,18,mid,,,,
 main,5_women,6,"18,288.95",216726934,"Elegant Mini White Peplum Dress with ruffle detail, size Large, *runs small*",Women,Dresses,"Above knee, mini",,,27,mid,,,,
 main,5_women,7,"18,288.95",13628648,Victoria’s Secret PINK Bikini Brazilian Bikini Bottom XS White,Women,Swimwear,Two-piece,PINK,,5,budget,,,,
