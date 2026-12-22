@@ -1,0 +1,66 @@
+row,stratum,item_title,brand_name,price_usd,your_label,guide_v1_label,why,type,decision
+64,1_handmade,Rengoku cosplay and wig Miccostumes demon slayer,,40,preloved,none,order 1: costumes / cosplay → none,clear rule,none
+66,1_handmade,Cyclops Visor Glasses Xmen Mask Cosplay Costume Geek Accessory Marvel Yellow 3D,,85,preloved,none,order 1: costumes / cosplay → none,clear rule,none
+72,1_handmade,Mikli 54mm Black Men's Eyeglasses Frame,Alain Mikli,89,preloved,minimal,black = detail (small brand doesn't matter when there's detail),clear rule,preloved; move eyeglasses to preloved unless they're tier 1 brands
+75,1_handmade,Miccostumes Mitsuri Cosplay,,40,preloved,none,order 1: costumes / cosplay → none,clear rule,none
+77,1_handmade,NASA Wallet,,10,preloved,none,order 1: wallets are non-wearables,clear rule,preloved; move wallets to preloved unless they're tier 1 brands
+78,1_handmade,Junko Enoshima Wig + Outfit Danganronpa cosplay NEED GONE bears included,,30,preloved,none,order 1: costumes / cosplay → none,clear rule,none
+80,1_handmade,Sakura Miku Cosplay With Wig,,27,preloved,none,order 1: costumes / cosplay → none,clear rule,none
+92,1_handmade,Monokuma Cosplay (USA/M),,15,preloved,none,order 1: costumes / cosplay → none,clear rule,none
+93,1_handmade,Japanese School Girl Sailor Uniform plus size Costume anime cosplay,,17,preloved,none,order 1: costumes / cosplay → none,clear rule,none
+96,1_handmade,Mermaid jewelry dish,Handmade,17,maximal,none,order 1: home item (jewelry dish),clear rule,none
+97,1_handmade,Doki Doki SR Kanao Tsuyuri Cosplay,Funimation Production,55,preloved,none,order 1: costumes / cosplay → none,clear rule,none
+98,1_handmade,Glass Girl Choker Necklace & Earrings Brown Hand knotted Leather,Handmade,38,maximal,minimal,no maximal-list word; brown + leather = detail,clear rule,minimal
+103,2_vintage_collectibles,brooch Winged insect brooch pin,,9,maximal,preloved,"no maximal-list word, no brand or color",judgment,preloved
+115,2_vintage_collectibles,"14K Gold Ring with Garnet, Emerald and Sapphire - Size 6.5",,245,minimal,designer,fine jewelry tier 1: 14K gold + emerald/sapphire at $150+,clear rule,designer
+119,2_vintage_collectibles,Coach mini Nolita charm bag,Coach,65,designer,none,"order 1: bag charm = non-wearable; Coach is tier B, so no tier A exception",clear rule,none
+129,2_vintage_collectibles,Soul Eater Belt,Buckle-Down,18,preloved,vintage,Soul Eater manga started in 2003 → franchise from 2003 or earlier,judgment,vintage
+131,2_vintage_collectibles,NWT Coach Mini Nolita Bag Charm With Heart Cherry Print Style No. CF006,Coach,68,designer,none,"order 1: bag charm = non-wearable; Coach is tier B, so no tier A exception",clear rule,none
+132,2_vintage_collectibles,BRAND NEW Louis Vuitton Key Cles monogram Pouch,Louis Vuitton,320,vintage,designer,"""brand new"" / ""rare"" aren't era cues → tier A",clear rule,designer
+134,2_vintage_collectibles,RARE James avery Anchor finial,James Avery,250,vintage,minimal,"""rare"" isn't an era cue; James Avery brand in title",clear rule,minimal
+135,2_vintage_collectibles,Holographic Glitter Plugs double flared.,Handmade,10,none,maximal,"gauge plugs (ear jewelry) are wearable; ""holographic"" + ""glitter"" are on the list",clear rule,maximal
+145,3_luxury,Rare Golden Goose sneakers,Golden Goose,360,vintage,designer,"""brand new"" / ""rare"" aren't era cues → tier A",clear rule,designer
+146,3_luxury,GGDB/ SSTAR sneakers,Golden Goose,183,athleisure,designer,order 3 (tier A: Golden Goose / Off-White / Bape) beats order 4 athleisure,clear rule,designer
+148,3_luxury,"Free People, new, limited edition dress.",Free People,275,designer,minimal,price alone never makes designer; Free People isn't on tier A/B → well-known brand,clear rule,minimal
+151,3_luxury,Freebird by Steven stair covered leather strappy boots,Freebird By Steven,150,maximal,minimal,no maximal-list word; leather = detail,judgment,minimal
+153,3_luxury,Mejuri ring,Ring,161,designer,minimal,Mejuri isn't on tier A/B (frozen); brand in title → minimal · candidate for tier B in v1.1,judgment,minimal
+162,3_luxury,Dooney and Bourke Disney,Dooney & Bourke,160,designer,vintage,"order 2 (Disney franchise) beats order 3 tier B, same as your rows 176 + 193",clear rule,vintage
+172,3_luxury,Nena and Co OOAK CDB,Nena & Co.,288,vintage,preloved,"""OOAK"" isn't an era cue; small brand, no detail",clear rule,preloved
+180,3_luxury,Freebird Bond Croco Red Discount,Freebird By Steven,175,maximal,minimal,"""croco"" isn't on the closed list; red = detail",clear rule,maximal; add croc or croco or crocodile to the list
+184,3_luxury,Selkie Wallflower ritz dress,,285,designer,minimal,Selkie isn't on tier A/B (frozen); brand in title → minimal · candidate for tier B in v1.1,judgment,designer; add selkie as a tier B designer
+185,3_luxury,Selkie Cali dress M,Revolve,290,designer,minimal,Selkie isn't on tier A/B (frozen); brand in title → minimal · candidate for tier B in v1.1,judgment,designer; add selkie as a tier B designer
+186,3_luxury,Nike x Off-White athletic shoes,Nike,171,athleisure,designer,order 3 (tier A: Golden Goose / Off-White / Bape) beats order 4 athleisure,clear rule,designer
+192,3_luxury,Red Wing 8131 Moc Toe Boot,Red Wing Heritage,250,preloved,minimal,Red Wing = well-known brand in title,clear rule,minimal
+196,3_luxury,Brahmin Crossbody,Brahmin,170,minimal,designer,tier B (Brahmin) at $150+,clear rule,designer
+200,4_men,gallery dept shirt,,75,preloved,designer,tier A (Gallery Dept) at any price,clear rule,designer
+206,4_men,Ecosys Space Guardian hoodie,Handmade,83.6,athleisure,preloved,"a hoodie isn't activewear unless an activewear brand; graphic, small brand",judgment,preloved
+211,4_men,Swatch Watch,Swatch,33,preloved,minimal,Swatch = well-known brand in title,clear rule,minimal
+212,4_men,"New Patagonia Pataloha Surf T-Shirt-Honolulu, Hawaii Exclusive (Grey-S)",Patagonia,85,maximal,minimal,no maximal-list word; Patagonia in title + grey,clear rule,athleisure; add patagonia as an athleisure brand
+215,4_men,Jansport Purdue University Gray 1/4 Zip Pullover Jacket Size Small,JanSport,30,vintage,preloved,college/sports team with no era cue → themed,clear rule,preloved
+219,4_men,Bsplit American flag swimming trunks XXL,,7,maximal,preloved,no maximal-list word; American flag = theme,judgment,preloved
+220,4_men,Darc sport “BURY ME IN DARC” desert dust acid wash shirt,Darc Sport,65,maximal,preloved,"no maximal-list word; ""BURY ME IN DARC"" slogan = theme beats detail",judgment,preloved
+227,4_men,Retro Alabama Power Co Champions Softball Sports T-Shirt White All Sizes,Gildan,28,preloved,vintage,"""retro"" as a style counts as an era cue",clear rule,vintage
+228,4_men,Flannels men,,13,preloved,minimal,flannel = fabric detail,clear rule,preloved; not enough detail or category info
+229,4_men,MeUndies Men Boxer Brief NWOT,MeUndies,14,preloved,minimal,"underwear: v1.0 says minimal; you proposed ""underwear → preloved"" (needs a v1.1 rule)",question,preloved; move underwear to preloved
+232,4_men,Bapesta shoes black and white,A Bathing Ape,140,athleisure,designer,order 3 (tier A: Golden Goose / Off-White / Bape) beats order 4 athleisure,clear rule,designer
+239,4_men,Small Orange Polo 2 Piece Short Set New,Polo Ralph Lauren,41,maximal,minimal,no maximal-list word; orange = detail,clear rule,minimal
+246,5_women,Ann Taylor LOFT Tank Sz XL Teal Green & Blue Design,Ann Taylor LOFT,18,maximal,minimal,no maximal-list word; teal green & blue = detail,clear rule,minimal
+247,5_women,"Elegant Mini White Peplum Dress with ruffle detail, size Large, *runs small*",,27,minimal,maximal,"""ruffle"" is on the maximal list",clear rule,"minimal; ""ruffle"" doesn't dictate maximalism especially if it's white and the title says ""elegant"""
+250,5_women,Medium Shorts and Tanks Sets,FOREVER 21,1.99,preloved,athleisure,category Athletic apparel > Shorts leans athleisure,judgment,preloved; forever21 is not really athleisure
+251,5_women,Bodycon Cut out midi dress,,12,preloved,maximal,"""bodycon"" + ""cutout"" are on the maximal list",clear rule,preloved; not enough detail or category info
+252,5_women,Farm Rio Intarsia Peasant Blouse Balloon Sleeve Long Sleeve,Farm Rio,51,maximal,minimal,no maximal-list word; Farm Rio in title + intarsia / balloon sleeve detail,judgment,minimal
+256,5_women,Adore Me  NWT corset long line bra 34D,Adore Me,18,preloved,maximal,"underwear: v1.0 says maximal; you proposed ""underwear → preloved"" (needs a v1.1 rule)",question,preloved; move underwear to preloved
+259,5_women,Killstar hoodie,KILLSTAR,33.25,athleisure,preloved,"Killstar is a goth brand, not activewear; small brand, no detail",judgment,preloved
+266,5_women,PINK BRA 32C,PINK,7,preloved,minimal,"underwear: v1.0 says minimal; you proposed ""underwear → preloved"" (needs a v1.1 rule)",question,preloved; move underwear to preloved
+267,5_women,BTS Pop-Up Map Of The Soul LOGO COACH JACKET 02 sz LARGE *NWTS,BTS,85,vintage,preloved,"BTS = current fandom → themed, not vintage",clear rule,preloved
+269,5_women,Juicy Couture pink crossbody,,40,maximal,minimal,no maximal-list word; Juicy Couture in title + pink,clear rule,preloved ; not enough info to tell maximal or minimal so move to preloved especially since it's a bag
+276,5_women,"Donald Pliner Tatum 2 Metal embellished brown thong, heeled sandals",Donald J. Pliner,35,maximal,minimal,"""embellished"" isn't a listed word; brown + metal = detail",judgment,maximal; add embellished to maximal list
+279,5_women,Nickelodeon Rug Rat Scrub Top  V-Neck XL Purple & Other Colors,Nickelodeon,12,vintage,none,order 1: scrubs = uniform (like the Grey's Anatomy pilot item),clear rule,none
+283,5_women,Dooney and Bourke,Dooney & Bourke,72,designer,minimal,tier B under $150 → keep checking → brand in title,clear rule,minimal
+284,5_women,Lug Can Can Grey Camo Shoulder Bag,Lug,26,preloved,maximal,"""camo"" is on the maximal list",clear rule,maximal
+286,5_women,Faith & Joy Leopard Print Blouse,,9,pmaximal,maximal,"typo fix: ""pmaximal"" → maximal (leopard)",clear rule,maximal
+288,5_women,"Floral necklace by Park Lane Hematite, Gold, Silver and Rose Gold",Park Lane,17.5,minimal,maximal,"""floral"" is on the maximal list",clear rule,maximal
+292,5_women,brown plaid skirt  ♡ worn twice,,15,preloved,maximal,"""plaid"" is on the maximal list",clear rule,maximal
+294,5_women,Genuine Harley Davidson Jacket (S),Harley-Davidson,51,vintage,minimal,old brands without an era cue aren't vintage; brand in title,clear rule,"vintage; add the word ""genuine"" as a vintge cue + harley davidson is a famous brand for resale "
+297,5_women,Victoria's Secret PINK | Date Racerback Push Up,Victoria's Secret,20,preloved,minimal,"underwear: v1.0 says minimal; you proposed ""underwear → preloved"" (needs a v1.1 rule)",question,preloved; move underwear to preloved
+298,5_women,Lauren Ralph Lauren velvet high neck tank top,Lauren Ralph Lauren,9.93,maximal,minimal,"""velvet"" isn't on the maximal list; fabric = detail",clear rule,preloved; velvet is not enough to consider it maximal unless it also adds another maximal color. not enough detail to bucket as maximal or minimal so move to preloved

@@ -1,6 +1,6 @@
 # Style guide: listing style labels
 
-**Version:** v0.4 (draft, Dec 21, 2026). Freeze as v1.0 before labeling the 240 main titles.
+**Version:** v1.1 (frozen, Dec 21, 2026). Written after adjudicating the 240 main labels; all 300 labeled titles follow it. Don't change the rules while labeling: flag `?` and add a note instead; fixes go into a later version.
 **Used for:** the hand-labeled gold set (`evals/gold_set_v1.csv`, M6) and the LLM style labeler (M7).
 **Data:** MerRec listings (Mercari US, 2023), fashion + handmade domains. Real data.
 
@@ -24,27 +24,30 @@ Go down the list and stop at the **first** label that fits. This order is also t
 | order | label | one-line test |
 | --- | --- | --- |
 | 1 | `none` (not a style item) | is it something you don't wear, a uniform, or a costume? (tier A luxury brand on a non-wearable → `designer`) |
-| 2 | `vintage` | is there an era cue, or a 20+ year old franchise? |
+| 2 | `vintage` | is there an era cue, a 20+ year old franchise, or a nostalgia brand? |
 | 3 | `designer` | tier A brand (any price), tier B brand at $150+, or fine jewelry at $150+? |
-| 4 | `athleisure` | is it activewear or an athletic shoe? |
-| 5 | `maximal` | is there a word from the maximal list? |
-| 6 | `preloved` (themed) | is the main signal a theme (religious, cultural, slogan, current fandom, sports, brand icon)? |
-| 7 | `minimal` | is it a plain piece with a **well-known** brand named in the title, or with descriptive detail? |
-| 8 | `preloved` | is it a plain piece with no well-known brand in the title and no descriptive detail? (any price) |
-| 9 | `none` | nothing above fits |
+| 4 | `athleisure` | is there an activewear garment word, an athletic shoe, or an activewear brand in the title? |
+| 5 | `preloved` (category) | is it underwear / lingerie, a wallet, or eyewear? |
+| 6 | `maximal` | is there a maximal-list word **plus one more detail**? |
+| 7 | `preloved` (themed) | is the main signal a theme (religious, cultural, slogan, current fandom, sports, brand icon)? |
+| 8 | `minimal` | **two details**, or a **well-known brand in the title + one detail**? |
+| 9 | `preloved` | anything plainer: one detail only, a brand only, or nothing (any price) |
+| 10 | `none` | nothing above fits |
 
-Examples of the order at work: "Vintage Gucci bag" → `vintage` (2 comes before 3). "Louis Vuitton leopard scarf" → `designer` (3 before 5). "Lululemon leopard leggings" → `athleisure` (4 before 5).
+**Counting details (v1.1):** a *detail* is a maximal-list word, a color, a fabric or material (incl. jewelry metals and stones), or a specific design detail. A **well-known brand in the title** also counts as one. Garment types, cuts ("high rise", "slim fit"), sizes and condition don't count.
+
+Examples of the order at work: "Vintage Gucci bag" → `vintage` (2 comes before 3). "Louis Vuitton leopard scarf" → `designer` (3 before 6). "Lululemon leopard leggings" → `athleisure` (4 before 6).
 
 ## 3. The labels
 
 ### `none` (order 1): not a style item
 Always `none`, checked first:
-- **non-wearables:** keychains, lanyards, badge reels, pins, patches, charms, wallets, ID holders, car accessories, home items, kits, figures, plush
+- **non-wearables:** keychains, lanyards, badge reels, pins, patches, charms, ID holders, car accessories, home items, kits, figures, plush
   - **exception (v0.4):** a **tier A** luxury brand on a non-wearable skips to `designer` ("Patek Philippe novelty notebook" → `designer`). Tier B brands and franchises don't get this exception ("Hello Kitty car plate" → `none`).
 - **uniforms and workwear:** scrubs, chef coats, work uniforms, school uniforms, duty / tactical uniform gear ("TDU" = Tactical Duty Uniform)
 - **costumes and cosplay**
 
-Bags, jewelry, watches, hats and shoes **are** wearable, so check them against the labels.
+Bags, jewelry, watches, hats and shoes **are** wearable, so check them against the labels. Wallets and eyewear aren't `none` either: see order 5 (v1.1).
 
 ### `vintage` (order 2): an earlier era, or nostalgia
 **Definition:** the listing points to a **past era** (20+ years before 2023, so 2003 or earlier), or to a **franchise that's 20+ years old** (nostalgia). Seller-stated: we can't check real age, so the seller's era words count.
@@ -60,13 +63,16 @@ Bags, jewelry, watches, hats and shoes **are** wearable, so check them against t
 - characters, films, shows, games, bands: Star Wars, classic Disney characters, Looney Tunes, Hello Kitty / Sanrio, Peanuts
 - **sports teams only with an era cue**: "Cooperstown", "throwback", a past year, a retired player on a throwback brand (Mitchell & Ness)
 
+**Nostalgia brands (closed list, v1.1)** → `vintage` even without an era word: Harley-Davidson. Add brands with the date.
+
 **Not vintage:**
 - sneaker model names: "Air Jordan **Retro** 1", "2012 Retro Jordan 11" (Nike product line; a year after 2003) → check the next labels
 - a year after 2003: "2006 festival shirt", "2012 graduate tee"
 - **current fandom** (franchise after 2003): Taylor Swift Eras Tour, BTS, ATEEZ, Demon Slayer → themed → `preloved`
 - current sports merch with no era cue → themed → `preloved`
 - **brand icons and mascots** (the Playboy Bunny): a brand's logo isn't a character franchise → themed → `preloved`
-- **old product brands without an era cue** (Fossil, Levi's, Coach): a brand's age isn't nostalgia → keep checking
+- **old product brands without an era cue** (Fossil, Levi's, Coach): a brand's age isn't nostalgia → keep checking (only the nostalgia-brand list above counts)
+- "rare", "brand new", "OOAK", "genuine" aren't era cues
 
 **Examples** (made up, not from the gold set):
 - "70s Suede Fringe Jacket" → `vintage`
@@ -82,14 +88,14 @@ Bags, jewelry, watches, hats and shoes **are** wearable, so check them against t
 - **jewelry + watch houses:** Tiffany & Co., Cartier, David Yurman, Van Cleef & Arpels, Rolex, Patek Philippe, Omega, Chrome Hearts
 - **luxury streetwear + designer collabs:** Off-White (incl. "Nike x Off-White"), Supreme, A Bathing Ape / Bape, Gallery Dept, Comme des Garçons, Acne Studios
 
-**Tier B · accessible luxury → `designer` only at the luxury price tier ($150+)**; under $150, keep checking (usually `minimal`, since the brand is in the title)
-- Coach, Michael Kors, Kate Spade, Tory Burch, Marc Jacobs, Dooney & Bourke, Brahmin, Longchamp, Furla, Rebecca Minkoff, Stuart Weitzman, Kurt Geiger, Ted Baker, Hugo Boss, Mulberry, Vince, Theory, Rag & Bone, Alice + Olivia, Sandro, Maje
+**Tier B · accessible luxury → `designer` only at the luxury price tier ($150+)**; under $150, keep checking (`minimal` if the title also has a detail, else `preloved`)
+- Coach, Michael Kors, Kate Spade, Tory Burch, Marc Jacobs, Dooney & Bourke, Brahmin, Longchamp, Furla, Rebecca Minkoff, Stuart Weitzman, Kurt Geiger, Ted Baker, Hugo Boss, Mulberry, Vince, Theory, Rag & Bone, Alice + Olivia, Sandro, Maje, Selkie (v1.1)
 
 **Fine jewelry · tier 1 → `designer`** when **both**:
 - a **precious metal or stone** is named in the title or any category column: solid gold (10k, 14k, 18k, 22k, 24k), platinum, diamond, sapphire, ruby, emerald
 - **and** the price tier is **luxury ($150+)**
 
-**Fine jewelry · tier 2 → keep checking** (usually `minimal`, since materials are descriptive detail): any jewelry under $150, or with semi-precious materials only: sterling silver / S925, gold-plated, gold-tone, gold-filled, quartz, topaz, amethyst, turquoise, crystal, cubic zirconia (CZ)
+**Fine jewelry · tier 2 → keep checking** (`minimal` with two materials or brand + material, else `preloved`): any jewelry under $150, or with semi-precious materials only: sterling silver / S925, gold-plated, gold-tone, gold-filled, quartz, topaz, amethyst, turquoise, crystal, cubic zirconia (CZ)
 
 **Rules:**
 - **price alone never makes a designer item.** A $285 sneaker isn't designer; a $90 Off-White tee is.
@@ -102,35 +108,42 @@ Bags, jewelry, watches, hats and shoes **are** wearable, so check them against t
 
 **Signals:**
 - garments: leggings, sports bra, joggers, sweatpants, athletic shorts, athletic skort, track jacket, tech tee
-- activewear brands: Lululemon, Athleta, Aybl, Zella, Vuori, Gymshark, Alo
+- activewear brands: Lululemon, Athleta, Aybl, Zella, Vuori, Gymshark, Alo, Patagonia (v1.1)
 - athletic shoes: running, basketball, training sneakers (Nike, Adidas, New Balance, Jordan, Skechers athletic)
-- `category_l2` = "Athletic apparel" leans athleisure, but the title still decides
+- **the title decides (v1.1):** it needs an activewear garment word, an athletic shoe word, or an activewear / athletic brand **in the title**. The category alone ("Athletic apparel", "Shoes > Athletic") isn't enough: "Medium Shorts and Tanks Sets" or "men shoes" → keep checking
 
 **Not athleisure:**
-- technical outdoor gear (hiking or fishing sandals, tactical belts) → keep checking (usually `minimal` when a well-known brand or detail is in the title; tactical **uniform** gear → `none`)
+- technical outdoor gear (hiking or fishing sandals, tactical belts) → keep checking (usually `minimal` with two details or brand + detail; tactical **uniform** gear → `none`)
 - swimwear → keep checking
 - fashion sneakers (category "Fashion sneakers", e.g. platform Converse) → keep checking
 
-### `maximal` (order 5): bold looks and bold styling
-**Definition:** the listing uses a word from the list below. **The list is closed**: only listed words count (an open list is a V2 idea). Match ignoring capital letters and plural / -y forms.
+### `preloved` · category (order 5): underwear, wallets, eyewear (v1.1)
+These go to `preloved` whatever their color or style words, unless order 2 (vintage) or 3 (designer, e.g. a tier A wallet) caught them first:
+- **underwear + lingerie:** bras, bralettes, boxers, briefs, panties, lingerie sets, babydolls (a corset bra too). Sports bras are activewear → order 4. Swimwear isn't underwear.
+- **wallets:** wallets, coin purses, card holders
+- **eyewear:** glasses, eyeglass frames, sunglasses
 
-- **prints:** floral, leopard, animal print, snake, zebra, plaid, polka dot, camo, paisley, tie-dye, geometric
+### `maximal` (order 6): bold looks and bold styling
+**Definition:** the listing uses a word from the list below **plus at least one more detail** (another listed word, a color, a material, a design detail, or a well-known brand in the title). **One listed word alone → `preloved`** (v1.1). **The list is closed**: only listed words count (an open list is a V2 idea). Match ignoring capital letters and plural / -y forms.
+
+- **prints:** floral, leopard, animal print, snake, croc / croco / crocodile, zebra, plaid, polka dot, camo, paisley, tie-dye, geometric
 - **color:** neon, hot pink, bright, metallic, glitter, sparkly, holographic, multicolor
-- **embellishment:** sequin, beaded, rhinestone, embroidered, fringe, ruffle, studded, feather
+- **embellishment:** sequin, beaded, rhinestone, embroidered, embellished, fringe, studded, feather ("ruffle" was removed in v1.1: it's a design detail)
 - **silhouette / style:** boho / bohemian, platform, chunky
 - **bold / provocative styling:** corset, bodycon, cutout, sheer, mesh, lingerie-style, crop top, vixen, sassy, trash / trashy, whore / whores
 
 **Not maximal:**
-- one colored basic: "teal tank", "green sweater" → `minimal` (color = descriptive detail)
+- one listed word alone: "Leopard Print Blouse", "Polka Dot Pajama Set" → `preloved` (v1.1)
+- one colored basic: "teal tank", "green sweater" → `preloved` (one detail isn't enough for minimal either)
 - "lace-up" (a closure) is not lace fabric
 - graphic tees with no listed word → keep checking (usually `preloved`)
 
-### `preloved` · themed (order 6): theme beats detail
+### `preloved` · themed (order 7): theme beats detail
 **Definition:** the title's **main signal is a theme or identity**, not plainness or boldness. A color or material in the title **doesn't** make it minimal. Themed items are **not** maximal either (a theme isn't a bold look).
 
 **Themes:**
 - **religious:** "Jesus Loves You hoodie", cross necklace
-- **cultural / ethnic:** "Indian bangles", "Mexican embroidered"... (a listed maximal word still wins at order 5)
+- **cultural / ethnic:** "Indian bangles", "Mexican embroidered"... (a maximal word + another detail still wins at order 6)
 - **slogan / message:** "Mama", "Good Vibes Only"
 - **current fandom** (after 2003): Taylor Swift, BTS, Demon Slayer
 - **sports teams** with no era cue
@@ -141,10 +154,10 @@ Bags, jewelry, watches, hats and shoes **are** wearable, so check them against t
 - "Playboy Bunny Logo Tee" → `preloved`
 - "Vintage Mickey Mouse Sweatshirt" → `vintage` (order 2 comes first)
 
-### `minimal` (order 7): plain pieces with a well-known brand in the title, or detail
-**Definition:** a **plain** piece (no maximal word, no theme) that has **either**:
+### `minimal` (order 8): two details, or a well-known brand + a detail
+**Definition (v1.1):** a **plain** piece (no maximal word, no theme) with **two details**, or a **well-known brand in the title plus one detail**. A brand alone or one detail alone → `preloved`. The two kinds of signal:
 - a **well-known brand named in the title**: a widely sold national or global brand ("Zara high rise jeans", "Anthropologie sweater", "Levi's", "Jessica Simpson sandals"; from the mini-pilot: J.Crew, Keen, Vans, Eddie Bauer, Urban Outfitters). Outdoor and skate brands count too. A brand that's only in `brand_name` **doesn't count**. **Small or unknown brands** ("UpWest", "Andree by Unit", "Pura Vida") **don't count either**: use the category for context and keep checking; if nothing else fits → `preloved`.
-- **descriptive detail**: a color, a fabric or material (including jewelry metals and stones), or a specific design detail
+- **descriptive detail**: a color, a fabric or material (including jewelry metals and stones), or a specific design detail (incl. ruffle, peplum, moc toe, high neck)
 
 **Counts as descriptive detail:** ivory, black, navy, maroon, pink, cashmere, wool, linen, silk, 100% cotton, leather, gold, silver, S925, diamond, rose quartz, ribbed, mock neck, V-neck, cable knit, acid wash
 
@@ -152,12 +165,13 @@ Bags, jewelry, watches, hats and shoes **are** wearable, so check them against t
 
 **Examples** (made up):
 - "Ivory 100% Cashmere Long Sleeve Sweater" → `minimal` (color + fabric)
-- "Madewell High Rise Jeans" → `minimal` (brand in title)
+- "Madewell Black High Rise Jeans" → `minimal` (brand + color) · "Madewell High Rise Jeans" → `preloved` (brand only; a cut isn't detail)
 - "Black Ribbed Tank" → `minimal` (color + knit)
-- "Coach Leather Wallet Purse, $95" → `minimal` (tier B under $150 → brand in title)
+- "Coach Leather Crossbody, $95" → `minimal` (tier B under $150 → brand + leather)
+- "Black Pants", "Flowy blue top", "Eddie Bauer jacket" → `preloved` (one detail, or brand only)
 
-### `preloved` (order 8): plain, generic basics
-**Definition:** a **plain** piece with **no well-known brand in the title and no descriptive detail**, at **any price**. Think "thrift-rack basics". A brand in `brand_name` alone doesn't change this. (On resale sites "preloved" usually just means *secondhand*; here it means **generic basics only**. Every listing in the data is secondhand.)
+### `preloved` (order 9): plain, generic basics
+**Definition (v1.1):** a piece without enough detail for maximal or minimal: **nothing, one detail only, or a brand only**, at **any price**. Think "thrift-rack basics". A brand in `brand_name` alone doesn't change this. (On resale sites "preloved" usually just means *secondhand*; here it means **generic basics only**. Every listing in the data is secondhand.)
 
 **Examples** (made up):
 - "Tank Top" (brand_name: some brand) → `preloved`
@@ -166,14 +180,14 @@ Bags, jewelry, watches, hats and shoes **are** wearable, so check them against t
 - "Graphic tee" → `preloved`
 - "UpWest Bikini Bottoms" → `preloved` (small brand, no detail)
 
-### `none` (order 9): no clear style signal
+### `none` (order 10): no clear style signal
 Nothing above fits. With preloved having no price cap, this should be rare for clothing.
 
 ## 4. Flags and notes
 
 - **`flag` = `?`** whenever you hesitate. Flagged titles become new rules or examples.
 - **`notes`**: a few words on why, especially for flagged titles and ties. Name the rule you used ("order 3 beat 5").
-- **`guide_version`**: the version you labeled with (`pilot`, `v0.1`, `v0.2`, `v0.3`, `v0.4`, `v1.0`).
+- **`guide_version`**: the version you labeled with (`pilot`, `v0.1`, `v0.2`, `v0.3`, `v0.4`, `v1.0`, `v1.1`).
 
 ## 5. Open questions
 
@@ -184,6 +198,17 @@ Nothing above fits. With preloved having no price cap, this should be rare for c
 - [x] ~~Tactical duty gear?~~ → uniform → `none` (v0.4)
 
 ## Changelog
+
+- **v1.1 · 2026-12-21:** after adjudicating the 240 main labels against v1.0 (175 / 240 matched; 65 reviewed one by one).
+  - **two-detail rule:** `maximal` needs a listed word + one more detail; `minimal` needs two details, or a well-known brand + one detail. Anything plainer → `preloved`.
+  - **new order 5:** underwear + lingerie, wallets, eyewear → `preloved` (wallets no longer `none`).
+  - **athleisure needs a signal in the title**; the category alone isn't enough.
+  - maximal list: **+ croc / croco / crocodile, + embellished, − ruffle** (now a design detail).
+  - **nostalgia brands** list → `vintage`: Harley-Davidson. "Genuine" is not an era cue.
+  - tier B **+ Selkie**; activewear brands **+ Patagonia**.
+  - all 300 labeled titles rechecked and set to `v1.1`.
+
+- **v1.0 · 2026-12-21:** frozen (same rules as v0.4) for labeling the 240 main titles.
 
 - **v0.4 · 2026-12-21:** after the mini-pilot (20 fresh titles labeled with v0.3; 14 of 20 matched the guide).
   - **tier A brands beat "non-wearable"**: a tier A luxury brand on a non-wearable → `designer`.

@@ -53,3 +53,28 @@
 - **Why:** fix the gaps on unseen titles before freezing v1.0, so the 240 main titles are labeled under one rulebook.
 - All 60 labeled rows (pilot + mini-pilot) now carry `guide_version = v0.4`; the pilot labels didn't change.
 
+## 2026-12-21: Style guide frozen as v1.0 (M6)
+- **Decision:** freeze the guide as v1.0 (same rules as v0.4) and label the 240 main titles with it.
+- **Why:** the label order held up on unseen titles; the v0.4 fixes were edge cases. Changing rules mid-labeling would make labels inconsistent and lower kappa.
+- **During labeling:** new edge cases get `flag = ?` + a note, not a rule change. The "well-known brand" judgment is watched in the kappa check; a closed brand list is the fallback.
+
+## 2026-12-21: Main labels adjudicated; style guide v1.1 (M6)
+- **What happened:** all 240 main titles labeled with v1.0. Checked against the guide: 175 / 240 matched. The 65 differences were reviewed one by one (`evals/gold_set_v1_main_review.csv`, `decision` column) and applied.
+- **Rule changes (v1.1):**
+  - **two-detail rule:** `maximal` = a maximal-list word + one more detail; `minimal` = two details, or a well-known brand in the title + one detail. A brand alone or one detail alone → `preloved`.
+  - **new order 5:** underwear + lingerie, wallets, eyewear → `preloved` (unless vintage or designer first). Wallets are no longer `none`.
+  - **athleisure** needs an activewear garment word, athletic shoe or activewear brand in the title; category alone isn't enough.
+  - maximal list: + croc / croco / crocodile, + embellished, − ruffle (design detail).
+  - **nostalgia brands** (closed list) → `vintage`: Harley-Davidson. "Genuine" was rejected as an era cue (would catch "genuine leather").
+  - tier B + Selkie; activewear brands + Patagonia.
+- **Knock-on:** all 300 labeled rows rechecked under v1.1 (35 more labels changed, e.g. "Black Pants" and "Eddie Bauer jacket" → `preloved`). All rows now `guide_version = v1.1`.
+- **Why:** the gold set must follow the guide the LLM will be given in M7; otherwise the LLM is graded wrong for following the rules.
+- **Watch:** label mix is now preloved 81 · designer 52 · none 41 · minimal 40 · vintage 35 · athleisure 32 · maximal 19 (main: maximal 12). Maximal may be too thin to score well → consider a top-up.
+
+## 2026-12-21: Maximal top-up (enrichment sample) (M6)
+- **Why:** only 19 maximal titles in the 300 randomly drawn labels (12 in main) → too few for per-label scores in M7.
+- **How:** `analyses/gold_set_topup_maximal_v1.sql` takes the same pool + hash order, skips everything already drawn, keeps titles with a v1.1 maximal-list word (skipping athletic / underwear / wallet / eyewear / swim categories), first 40 candidates. Labeled with v1.1 → 31 maximal, 5 preloved, 4 vintage. Two source titles had cp437 mojibake ("WomenÆs", "AFTCOû") and were repaired.
+- **Confirmed rules while labeling:** for maximal, the second detail can be any detail (a color, a fabric or a well-known brand counts); a title with a maximal-list word can't be `minimal`; bands from 2003 or earlier count as 20+ year franchises (Marilyn Manson → `vintage`).
+- **Important:** the top-up is keyword-screened, **not random**: `sample_part = topup_maximal`, no design weight. Use it for per-label scores (precision / recall), **never** for weighted style-mix estimates (use the 300 random rows + design weights for those).
+- **Result:** 340 labeled titles, maximal 50 (19 random + 31 top-up). All rows `guide_version = v1.1`.
+
